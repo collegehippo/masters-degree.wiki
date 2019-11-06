@@ -40,5 +40,5 @@ https://www.collegehippo.com/graduate-school/programs/no-gre-required-computer-a
 **Universities for Master’s Program in Computer Science** 
 https://www.collegehippo.com/graduate-school/programs/top-ranked-masters-degree-computer-and-information-sciences
 
-**GRE Score requirement for admissions Master’s Program in Computer Science **
+**GRE Score requirement for admissions Master’s Program in Computer Science**
 https://www.collegehippo.com/graduate-school/programs/gre-score-computer-and-information-sciences
