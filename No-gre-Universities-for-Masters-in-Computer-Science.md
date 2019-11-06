@@ -34,6 +34,8 @@ https://www.colorado.edu/cs/apply/graduate-admissions/eligibility-requirements
 GRE general aptitude tests (Verbal, Quantitative, and Analytical) and subject test scores are recommended, but not required for Computer science graduate program. In some cases, the scores may provide helpful supporting information. Applicants need not submit official scores through ETS.
 https://cs.illinois.edu/admissions/graduate/applications-process-requirements
 
+
+
 **List of universities which do not require GRE for admissions to Master’s program in Computer Science**
 https://www.collegehippo.com/graduate-school/programs/no-gre-required-computer-and-information-sciences
 
