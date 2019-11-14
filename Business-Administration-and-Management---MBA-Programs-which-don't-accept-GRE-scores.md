@@ -38,5 +38,5 @@ https://www.collegehippo.com/graduate-school/programs/no-gre-required-business-a
 **Universities for Master’s Program in Business Administration and Management - MBA**                              
 https://www.collegehippo.com/graduate-school/programs/top-ranked-masters-degree-business-administration-and-management-mba
 
-**GRE Score requirement for admissions Master’s Program in Business Administration and Management - MBA **             
+**GRE Score requirement for admissions Master’s Program in Business Administration and Management - MBA**                  
 https://www.collegehippo.com/graduate-school/programs/gre-score-business-administration-and-management-mba
